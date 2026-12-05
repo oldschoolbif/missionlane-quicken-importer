@@ -1,0 +1,11 @@
+# Deny by default: this directory can contain sensitive financial records.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/LICENSE
+!/Update Quicken.pyw
+!/System/
+/System/*
+!/System/mission_lane_to_quicken.py
+!/System/quicken_statement_importer.py
